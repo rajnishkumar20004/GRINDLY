@@ -61,3 +61,22 @@ body{
     margin-top: 10px;
     
 }
+.progress-card{
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 18px;
+
+}
+.progress-track{
+    background: lightgray;
+    height: 12px;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+.progress-fill{
+    background: #0b9b6a;
+    width: 80%;
+    height: 100%;
+    border-radius: 12px;
+}
